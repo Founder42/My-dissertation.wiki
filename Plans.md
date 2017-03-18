@@ -1,16 +1,15 @@
-#Data reduction
-##Suzaku
-###XIS
+# Data reduction
+## Suzaku
+### XIS
 - [ ] Amend the BACKSCAL value
-
 - [ ] Do the half-time observation
-###HXD
+### HXD
 - [ ] Produce spectrum product
 
-##NuSTAR
+## NuSTAR
 - [ ] Produce spectrum product
 
-#Model fitting
-##XSTAR
+# Model fitting
+## XSTAR
 - [ ] Producing the ATABLE (contact Ashtosshi)
 
