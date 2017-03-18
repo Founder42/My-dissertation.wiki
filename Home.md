@@ -1,4 +1,4 @@
-#Cygnus X-1 in the hard state
+# Cygnus X-1 in the hard state
 
 Cyg X-1 was one of the first X-ray sources detected in 1964 and the first dynamically
 confirmed black hole. It is a high- mass X-ray binary system with a black hole
@@ -7,6 +7,7 @@ Concensus has been reached among previous studies over the past 30 years that th
 black hole in Cyg X-1 system obtains high spin both in hard state (Fabian et al. 2012a),
 in soft state (Gou et al. 2011, Tomsick et al. 2014) and during transition (Duro et al.
 2011).
+
 However, due to different observations and models they applied in their studies, there
 still exists many discrepancies in constraining the innermost edge of the black hole
 accretion disk which influences the measurement of the black hole spin. Done and
