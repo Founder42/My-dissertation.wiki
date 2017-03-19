@@ -45,13 +45,13 @@ source file ` xis1_half_sr.pha `.
 > input rmf file:    
 > energy step file: medium    
 ```
+
+get `xis1_half.arf`.    
  
  
-
-
 - add sr, bkg and rsp together:  **later**
 
 ### Full-time observation spectrum:
-- do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf`
+- do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf` , `xis_full.arf`
 
 
