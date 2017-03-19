@@ -1,7 +1,6 @@
 # Suzaku
 ## XIS
-
-1. half-time observation: 
+### half-time observation: 
 
 - filter time    
 
@@ -21,11 +20,15 @@ In this case, start time is `2014-05-19T06:38:31`, stop time is `2014-05-21T09:0
         :> filter region    
         :> extract all    
         :> plot spectrum    
-        :> save spectrum resp=yes
+        :> save spectrum 
 
 
-source file ` xis1_half_sr.pha ` , rmf and arf files are combined into ` xis1_half_sr.rsp` 
+source file ` xis1_half_sr.pha `. 
 
 - do the same with background region ( ` xis1_bk1.reg `) to get ` xis1_half_bk.pha `
 
+- extract rmf and arf file:
 
+
+
+- add sr, bkg and rsp together:
