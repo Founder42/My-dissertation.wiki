@@ -29,7 +29,18 @@ source file ` xis1_half_sr.pha `.
 
 - extract rmf file: ` xisrmfgen ` to get ` xis_half.rmf `
 
-- extract arf file:   **later** 
+- extract arf file:   
+      
+```
+> xissimarfgen    
+> source position: ra > 299.5904    dec > 35.2017    
+> num of region: 1
+> region mode: SKYREG
+> region file: xis1_sr1.reg    
+> input attitude file: ae409049010_cali2.att    
+> input rmf file:    
+```
+ 
  
 
 
