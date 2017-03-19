@@ -16,7 +16,7 @@ to save GTI files for later use.
 In this case, start time is `2014-05-19T06:38:31`, stop time is `2014-05-21T09:06:00` . GTI was wrote to file 
 `suzaku_xis_half_keybd_gti001.xsl`
 
-- filter region (the same region as full-time observation) and extract spectrum:
+- filter region (the same region as full-time observation) and extract source spectrum:
 
         :> filter region    
         :> extract all    
@@ -24,6 +24,8 @@ In this case, start time is `2014-05-19T06:38:31`, stop time is `2014-05-21T09:0
         :> save spectrum resp=yes
 
 
-source file ` xis1_half_sr.pha ` , background file ` xis1_half_bk.pha` 
+source file ` xis1_half_sr.pha ` , rmf and arf files are combined into ` xis1_half_sr.rsp` 
+
+- do the same with background region ( ` xis1_bk1.reg `)
 
 
