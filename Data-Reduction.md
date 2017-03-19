@@ -32,13 +32,18 @@ source file ` xis1_half_sr.pha `.
 - extract arf file:   
       
 ```
-> xissimarfgen    
+> xissimarfgen
+> Instrument Name: XIS1    
+> source mode: J2000   
 > source position: ra > 299.5904    dec > 35.2017    
 > num of region: 1
 > region mode: SKYREG
 > region file: xis1_sr1.reg    
+> limit mode: NUM_PHOTON    
+> number of photons: 400000       
 > input attitude file: ae409049010_cali2.att    
 > input rmf file:    
+> energy step file: medium    
 ```
  
  
