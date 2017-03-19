@@ -26,6 +26,6 @@ In this case, start time is `2014-05-19T06:38:31`, stop time is `2014-05-21T09:0
 
 source file ` xis1_half_sr.pha ` , rmf and arf files are combined into ` xis1_half_sr.rsp` 
 
-- do the same with background region ( ` xis1_bk1.reg `)
+- do the same with background region ( ` xis1_bk1.reg `) to get ` xis1_half_bk.pha `
 
 
