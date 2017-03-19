@@ -1,6 +1,6 @@
 # Suzaku
 ## XIS
-### half-time observation: 
+### half-time spectrum: 
 
 - filter time    
 
@@ -27,8 +27,15 @@ source file ` xis1_half_sr.pha `.
 
 - do the same with background region ( ` xis1_bk1.reg `) to get ` xis1_half_bk.pha `
 
-- extract rmf and arf file:
+- extract rmf file: ` xisrmfgen ` to get ` xis_half.rmf `
+
+- extract arf file: * later *
+ 
 
 
+- add sr, bkg and rsp together: * later *
 
-- add sr, bkg and rsp together:
+### Full-time observation spectrum:
+- do the same as above to get: 
+
+
