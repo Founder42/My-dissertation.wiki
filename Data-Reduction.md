@@ -21,7 +21,7 @@ In this case, start time is `2014-05-19T06:38:31`, stop time is `2014-05-21T09:0
         :> filter region    
         :> extract all    
         :> plot spectrum    
-        :> save spectrum
+        :> save spectrum resp=yes
 
 
 source file ` xis1_half_sr.pha ` , background file ` xis1_half_bk.pha` 
