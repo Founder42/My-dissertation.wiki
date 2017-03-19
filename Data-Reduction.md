@@ -29,13 +29,13 @@ source file ` xis1_half_sr.pha `.
 
 - extract rmf file: ` xisrmfgen ` to get ` xis_half.rmf `
 
-- extract arf file: * later *
+- extract arf file:   **later** 
  
 
 
-- add sr, bkg and rsp together: * later *
+- add sr, bkg and rsp together:  **later**
 
 ### Full-time observation spectrum:
-- do the same as above to get: 
+- do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf`
 
 
