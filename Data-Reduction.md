@@ -48,8 +48,15 @@ source file ` xis1_half_sr.pha `.
 
 get `xis1_half.arf`.    
  
- 
-- add sr, bkg and rsp together:  **later**
+- rebin: **later**
+
+> We bin the spectra to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 30 after background subtraction.
+
+- change BACKSCAL keywords: **later**
+
+> A portion of the source extraction region includes inactive regions of the detector, and we accounted for this by adjusting the BACKSCAL keyword in the source spectral file.
+
+mannually calculated the source extraction region and choose the background extraction region to be the same area as the source extraction region to avoid this correction.
 
 ### Full-time observation spectrum:
 - do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf` , `xis_full.arf`
