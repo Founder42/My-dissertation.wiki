@@ -15,7 +15,9 @@ to save GTI files for later use.
 In this case, start time is `2014-05-19T06:38:31`, stop time is `2014-05-21T09:06:00` . GTI was wrote to file 
 `suzaku_xis_half_keybd_gti001.xsl`
 
-- filter region (the same region as full-time observation) and extract source spectrum:
+- filter region (the same region `xis1_sr.reg` as full-time observation) and extract source spectrum:
+
+> For making the XIS1 spectrum, we used an annular extraction region with an inner radius of 1 and an outer radius of 4 .
 
         :> filter region    
         :> extract all    
@@ -56,9 +58,15 @@ get `xis1_half.arf`.
 
 > A portion of the source extraction region includes inactive regions of the detector, and we accounted for this by adjusting the BACKSCAL keyword in the source spectral file.
 
-mannually calculated the source extraction region and choose the background extraction region to be the same area as the source extraction region to avoid this correction.
+Mannually calculated the source extraction region and choose the background extraction region to be the same area as the source extraction region to avoid this correction.
+
+In this case, the equivalent size of the background extraction must be
 
 ### Full-time observation spectrum:
 - do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf` , `xis_full.arf`
+
+PS: a note for how to insert equation in github:
+
+![equation](http://latex.codecogs.com/gif.latex?\frac{5+4+(2-3-(6+\frac{4}{5}))}{3(6-2)(2-7)})
 
 
