@@ -54,6 +54,8 @@ get `xis1_half.arf`.
 
 > We bin the spectra to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 30 after background subtraction.
 
+mutiply the original bin width by 3 times.
+
 - change BACKSCAL keywords: 
 
 > A portion of the source extraction region includes inactive regions of the detector, and we accounted for this by adjusting the BACKSCAL keyword in the source spectral file.
