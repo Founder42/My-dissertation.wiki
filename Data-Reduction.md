@@ -54,13 +54,15 @@ get `xis1_half.arf`.
 
 > We bin the spectra to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 30 after background subtraction.
 
-- change BACKSCAL keywords: **later**
+- change BACKSCAL keywords: 
 
 > A portion of the source extraction region includes inactive regions of the detector, and we accounted for this by adjusting the BACKSCAL keyword in the source spectral file.
 
 Mannually calculated the source extraction region and choose the background extraction region to be the same area as the source extraction region to avoid this correction.
 
-In this case, the equivalent size of the background extraction must be
+In this case, the equivalent size of the background extraction must be a box of _260 pix * 435.1162 pix_ . And the background region has been cut into two part laying in the opposite side of the source ( `xis1_bk.reg` )
+
+
 
 ### Full-time observation spectrum:
 - do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf` , `xis_full.arf`
