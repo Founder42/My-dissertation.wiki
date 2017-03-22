@@ -50,11 +50,11 @@ source file ` xis1_half_sr.pha `.
 
 get `xis1_half.arf`.    
  
-- rebin: **later**
+- rebin: **later**   **haven't done**  
 
-> We bin the spectra to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 30 after background subtraction.
+> We bin the spectra to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 30 after background subtraction.  
 
-mutiply the original bin width by 3 times.
+**oversample factor** means *no bin width should be narrower that 1/3 of the spectral resolution ( the FWHM of resolution at the central photon energy of the group)* . `optimal_binning.py` is applied in this case. **reference required**
 
 - change BACKSCAL keywords: 
 
