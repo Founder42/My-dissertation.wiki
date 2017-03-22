@@ -83,7 +83,7 @@ steminputs=ae409049010 entry_stage=1 \
 exit_stage=2 clobber=yes instrument=PIN
 ```
 
-2.     
+2. download NXB: version 2. [ae409049010_hxd_pinbgd.evt.gz] (ftp://legacy.gsfc.nasa.gov/suzaku/data/background/pinnxb_ver2.2_tuned/2014_05/)   
 > Cyg X-1 was observed at the XIS nominal position with a net HXD exposure of 107.0 ks, and detected up to 400 keV by GSO.    
 
 
