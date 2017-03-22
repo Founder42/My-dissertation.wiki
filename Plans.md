@@ -1,8 +1,8 @@
 # Data reduction
 ## Suzaku
 ### XIS
-- [ ] Amend the BACKSCAL value
-- [ ] Do the [ half-time observation ](https://github.com/Founder42/My-dissertation/wiki/Data-Reduction#xis)
+- [x] Amend the BACKSCAL value
+- [x] Do the [ half-time observation ](https://github.com/Founder42/My-dissertation/wiki/Data-Reduction#xis)
 ### HXD
 - [ ] Produce spectrum product
 
