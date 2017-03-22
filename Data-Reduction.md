@@ -69,6 +69,10 @@ In this case, the equivalent size of the background extraction must be a box of 
 ### Full-time observation spectrum:
 - do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf` , `xis_full.arf`
 
+## HXD
+
+> The HXD data was analyzed in the standard manner using the perl script `hxdpinxbpi` and `hxdgsoxbpi` for PIN and GSO respectively. The modeled non X-ray background (NXB) was taken from public ftp sites, and cosmic X-ray background (CXB) was also subtracted based on previous HEAO observations (Gruber et al. 1999) for PIN. A 1 per cent systematic error was added for each spectral bin. In the spectral fitting, we used the energyresponses:  *ae_hxd_pinxinome1120110601.rsp* for PIN and *ae_hxd_gsoxinom_20100524.rsp* with an additional correction file ( *ae_hxd_gsoxinom_crab_20100526.arf*) for GSO.
+
 PS: a note for how to insert equation in github:
 
 ![equation](http://latex.codecogs.com/gif.latex?\frac{5+4+(2-3-(6+\frac{4}{5}))}{3(6-2)(2-7)})
