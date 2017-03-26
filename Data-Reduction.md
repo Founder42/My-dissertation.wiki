@@ -109,7 +109,7 @@ timfile=./409049010/auxil/ae409049010.tim \
 hxd_gsogpt=$CALDB/data/suzaku/hxd/bcf/ae_hxd_gsogpt_20110819.fits
 ```
 
-*hk files seems broken, redownload it and retry*
+*hk files seems broken, [redownload](ftp://legacy.gsfc.nasa.gov/suzaku/data/obs/4/409049010/auxil/) it and retry*
 
 PS: a note for how to insert equation in github:
 
