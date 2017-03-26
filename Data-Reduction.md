@@ -109,6 +109,8 @@ timfile=./409049010/auxil/ae409049010.tim \
 hxd_gsogpt=$CALDB/data/suzaku/hxd/bcf/ae_hxd_gsogpt_20110819.fits
 ```
 
+*hk files seems broken, redownload it and retry*
+
 PS: a note for how to insert equation in github:
 
 ![equation](http://latex.codecogs.com/gif.latex?\frac{5+4+(2-3-(6+\frac{4}{5}))}{3(6-2)(2-7)})
