@@ -109,7 +109,10 @@ timfile=./409049010/auxil/ae409049010.tim \
 hxd_gsogpt=$CALDB/data/suzaku/hxd/bcf/ae_hxd_gsogpt_20110819.fits
 ```
 
-*hk files seems broken, [redownload](ftp://legacy.gsfc.nasa.gov/suzaku/data/obs/4/409049010/auxil/) it and retry*
+hk files seems broken, [redownload](ftp://legacy.gsfc.nasa.gov/suzaku/data/obs/4/409049010/auxil/) it and retry    
+done.
+
+2. NXB was downloaded: ver 2.6 [ae409049010_hxd_gsobgd.evt](ftp://legacy.gsfc.nasa.gov/suzaku/data/background/gsonxb_ver2.6/2014_05/)
 
 PS: a note for how to insert equation in github:
 
