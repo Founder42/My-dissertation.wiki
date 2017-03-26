@@ -94,6 +94,20 @@ exit_stage=2 clobber=yes instrument=PIN
 
 1. extract clean file:    
 ```
+> aepipeline indir=./409049010 \
+outdir=./409049010_out/gso \
+steminputs=ae409049010 \
+entry_stage=1 \
+exit_stage=2 \
+instrument=GSO \
+attitude=./409049010/auxil/ae409049010.att \
+housekeeping=./409049010/auxil/ae409049010.hk \
+extended_housekeeping=./409049010/auxil/ae409049010.ehk \
+makefilter=./409049010/auxil/ae409049010.mkf \
+orbit=./409049010/auxil/ae409049010.orb \
+timfile=./409049010/auxil/ae409049010.tim \
+hxd_gsogpt=$CALDB/data/suzaku/hxd/bcf/ae_hxd_gsogpt_20110819.fits
+```
 
 PS: a note for how to insert equation in github:
 
