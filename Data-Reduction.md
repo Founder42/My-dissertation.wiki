@@ -114,6 +114,8 @@ done.
 
 2. NXB was downloaded: ver 2.6 [ae409049010_hxd_gsobgd.evt](ftp://legacy.gsfc.nasa.gov/suzaku/data/background/gsonxb_ver2.6/2014_05/)
 
+3. hxdgsoxbpi with the group file gsobgd64bin.dat
+
 PS: a note for how to insert equation in github:
 
 ![equation](http://latex.codecogs.com/gif.latex?\frac{5+4+(2-3-(6+\frac{4}{5}))}{3(6-2)(2-7)})
