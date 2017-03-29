@@ -122,7 +122,7 @@ done.
 > We used a 150 circular extraction region for the source spectrum, and a 100 region for the background, taken from an area of the detector not strongly contaminated by source counts (i.e. the furthest away part of
 the field from Cyg X-1). The source flux is at least an order of magnitude higher than that of the background over the whole band, so variations in the background with position or off-axis angle will not affect our results.
 
-[caldb download](ftp://cda.cfa.harvard.edu/pub/arcftp/heasarc/caldb/data/nustar/fpm/)
+[caldb download](https://heasarc.gsfc.nasa.gov/FTP/caldb/data/nustar/fpm/bcf/)
 
 2. rebin the data:    
 > The NuSTAR spectra are binned to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 50 after background subtraction.
