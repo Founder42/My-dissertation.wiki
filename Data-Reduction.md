@@ -116,6 +116,12 @@ done.
 
 3. hxdgsoxbpi with the group file gsobgd64bin.dat
 
+# NuSTAR
+
+1. spectrum extraction:    
+> We used a 150 circular extraction region for the source spectrum, and a 100 region for the background, taken from an area of the detector not strongly contaminated by source counts (i.e. the furthest away part of
+the field from Cyg X-1). The source flux is at least an order of magnitude higher than that of the background over the whole band, so variations in the background with position or off-axis angle will not affect our results.
+
 PS: a note for how to insert equation in github:
 
 ![equation](http://latex.codecogs.com/gif.latex?\frac{5+4+(2-3-(6+\frac{4}{5}))}{3(6-2)(2-7)})
