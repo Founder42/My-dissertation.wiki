@@ -50,7 +50,7 @@ source file ` xis1_half_sr.pha `.
 
 get `xis1_half.arf`.    
  
-- rebin: **later**   **haven't done**  
+- rebin: 
 
 > We bin the spectra to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 30 after background subtraction.  
 
@@ -96,6 +96,10 @@ exit_stage=2 clobber=yes instrument=PIN
 3. CXB is calibrated by `hxdpinxbpi` according to [Bolt. 1987](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1987IAUS..124..611B)  
 
 4. rebin: **later** add 1 percent of systematic error to each bin.
+```
+grppha:
+> systematics 0 256 0.01
+```
 
 ### GSO
 
