@@ -95,7 +95,7 @@ exit_stage=2 clobber=yes instrument=PIN
 
 3. CXB is calibrated by `hxdpinxbpi` according to [Bolt. 1987](http://adsabs.harvard.edu/cgi-bin/nph-bib_query?bibcode=1987IAUS..124..611B)  
 
-4. rebin: **later** add 1 percent of systematic error to each bin.
+4. rebin:  add 1 percent of systematic error to each bin.
 ```
 grppha:
 > systematics 0 256 0.01
