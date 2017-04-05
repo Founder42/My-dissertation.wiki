@@ -147,6 +147,7 @@ the field from Cyg X-1). The source flux is at least an order of magnitude highe
 grppha:
 > group 0 4096 3
 > group MIN 2500
+```
 
 PS: a note for how to insert equation in github:
 
