@@ -54,7 +54,14 @@ get `xis1_half.arf`.
 
 > We bin the spectra to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 30 after background subtraction.  
 
-**oversample factor** means *no bin width should be narrower that 1/3 of the spectral resolution ( the FWHM of resolution at the central photon energy of the group)* . `optimal_binning.py` is applied in this case. **reference required**
+**oversample factor** means *no bin width should be narrower that 1/3 of the spectral resolution ( the FWHM of resolution at the central photon energy of the group)* . 
+
+```
+grppha
+> chkey ......
+> group 0 4096 3
+> group MIN 900
+```
 
 - change BACKSCAL keywords: 
 
@@ -114,7 +121,7 @@ done.
 
 2. NXB was downloaded: ver 2.6 [ae409049010_hxd_gsobgd.evt](ftp://legacy.gsfc.nasa.gov/suzaku/data/background/gsonxb_ver2.6/2014_05/)
 
-3. hxdgsoxbpi with the group file gsobgd64bin.dat
+3. `hxdgsoxbpi` with the group file *gsobgd64bin.dat*
 
 # NuSTAR
 
@@ -123,6 +130,11 @@ done.
 the field from Cyg X-1). The source flux is at least an order of magnitude higher than that of the background over the whole band, so variations in the background with position or off-axis angle will not affect our results.
 
 [caldb download](https://heasarc.gsfc.nasa.gov/FTP/caldb/data/nustar/fpm/bcf/)
+
+```
+> nupipeline
+> nuproducts
+```
 
 2. rebin the data:    
 > The NuSTAR spectra are binned to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 50 after background subtraction.
