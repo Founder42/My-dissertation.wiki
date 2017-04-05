@@ -143,6 +143,11 @@ the field from Cyg X-1). The source flux is at least an order of magnitude highe
 2. rebin the data:    
 > The NuSTAR spectra are binned to oversample the spectral resolution by a factor of 3, and to a minimum signal to noise ratio of 50 after background subtraction.
 
+```
+grppha:
+> group 0 4096 3
+> group MIN 2500
+
 PS: a note for how to insert equation in github:
 
 ![equation](http://latex.codecogs.com/gif.latex?\frac{5+4+(2-3-(6+\frac{4}{5}))}{3(6-2)(2-7)})
