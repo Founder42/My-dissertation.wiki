@@ -15,6 +15,18 @@
     - whether to use half or full XIS1 (does the power index ![equation](http://latex.codecogs.com/gif.latex?\Gamma) vary among them? Why?)
     - whether to add systematic error to them?
 
+_**TBABS**_ ![equation](http://latex.codecogs.com/gif.latex?\n=6.0\times10^{21}cm^{-2})
+
+1. **try** : 001    
+ **model** :  _const\*TBABS\*powerlaw_    
+ **data** : 5d,6d    
+ **result** : 
+   
+| obs | PhoIdex | error  |
+| --- | ------- | ------ |
+| 5d  | 2.1358  | 0.0019 |
+| 6d  | 2.182   | 0.003  |
+
 ## *XSTAR* 
 
 - [ ] grid spilting?
