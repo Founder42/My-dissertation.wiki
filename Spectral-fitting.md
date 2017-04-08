@@ -30,9 +30,9 @@ _**TBABS**_ ![equation](http://latex.codecogs.com/gif.latex?\n=6.0\times10^{21}c
  **discussion** : not sure whether this is a large deviation, requires a broad-band fitting with all obs.
 
 2. **try** : 002    
-**data** : all
-**discription** : when all PhoIdex are linked, chi-2 is larger than when we free XIS. And the deviation is not small. I found that there exists a deviation in PhoIndex between NuSTAR and XIS1, but the deviation between half and full XIS1 is rather small. Here I ignore channels in GSO higher than 400keV to avoid an unstable cutoff. Maybe I should try to add some systemetic error? 
-
+**data** : all    
+**discription** : when all PhoIdex are linked, chi-2 is larger than when we free XIS. And the deviation is not small. I found that there exists a deviation in PhoIndex between NuSTAR and XIS1, but the deviation between half and full XIS1 is rather small. Here I ignore channels in GSO higher than 400keV to avoid an unstable cutoff. Maybe I should try to add some systemetic error?     
+**model** :  `const*TBABS*powerlaw`    
 
 
 ## *XSTAR* 
