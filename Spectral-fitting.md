@@ -18,7 +18,7 @@
 _**TBABS**_ ![equation](http://latex.codecogs.com/gif.latex?\n=6.0\times10^{21}cm^{-2})
 
 1. **try** : 001    
- **model** :  _const\*TBABS\*powerlaw_    
+ **model** :  `const*TBABS*powerlaw`    
  **data** : 5d,6d    
  **result** : 
    
@@ -26,6 +26,11 @@ _**TBABS**_ ![equation](http://latex.codecogs.com/gif.latex?\n=6.0\times10^{21}c
 | --- | ------- | ------ |
 | 5d  | 2.1358  | 0.0019 |
 | 6d  | 2.182   | 0.003  |
+
+ **discussion** : not sure whether this is a large deviation, requires a broad-band fitting with all obs. 
+
+2. **try** : 002
+
 
 ## *XSTAR* 
 
