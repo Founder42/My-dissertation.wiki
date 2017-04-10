@@ -36,8 +36,15 @@ _**TBABS**_ ![equation](http://latex.codecogs.com/gif.latex?\n=6.0\times10^{21}c
 
 3. **try** : 003   
  **model** :  `const*TBABS*(cutoffpl+diskbb)`    
- **data** : 5d,6d    
- **result** :  At last I found that I didn't excluded the 38-43 keV channel of PIN. The results 
+ **data** : without 6d    
+ **result** :  At last I found that I didn't excluded the 38-43 keV channel of PIN. The results is nonsense. (sad...)
+
+4. **try** : 004   
+ **model** :  `const*TBABS*(cutoffpl+diskbb)`    
+ **data** : without 6d    
+ **result** : with the correct fitting range.
+
+5. **try** : 005
 
 ## *XSTAR* 
 
