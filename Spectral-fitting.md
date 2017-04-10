@@ -34,11 +34,16 @@ _**TBABS**_ ![equation](http://latex.codecogs.com/gif.latex?\n=6.0\times10^{21}c
 **discription** : when all PhoIdex are linked, chi-2 is larger than when we free XIS. And the deviation is not small. I found that there exists a deviation in PhoIndex between NuSTAR and XIS1, but the deviation between half and full XIS1 is rather small. Here I ignore channels in GSO higher than 400keV to avoid an unstable cutoff. Maybe I should try to add some systemetic error?     
 **model** :  `const*TBABS*powerlaw`    
 
+3. **try** : 003   
+ **model** :  `const*TBABS*(cutoffpl+diskbb)`    
+ **data** : 5d,6d    
+ **result** :  At last I found that I didn't excluded the 38-43 keV channel of PIN. The results 
 
 ## *XSTAR* 
 
-- [ ] grid spilting?
-- [ ] input spectrum
+- [x] grid spilting? 400 grids
+- [x] input spectrum: powerlaw with the index of 1.63 and temperature with the diskin temperature of 0.53 keV    
+I adjusts the `xstinitable.par`.
 
 # Iron-line fitting
 
