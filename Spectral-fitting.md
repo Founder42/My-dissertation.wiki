@@ -42,7 +42,7 @@ _**TBABS**_ ![equation](http://latex.codecogs.com/gif.latex?\n=6.0\times10^{21}c
 4. **try** : 004   
  **model** :  `const*TBABS*(cutoffpl+diskbb)`    
  **data** : without 6d    
- **result** : with the correct fitting range.
+ **result** : with the correct fitting range. soft excess and high energy cutoff are not eliminated.
 
 5. **try** : 005
 
