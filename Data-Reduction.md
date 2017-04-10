@@ -74,7 +74,8 @@ In this case, the equivalent size of the background extraction must be a box of 
 
 
 ### Full-time observation spectrum:
-- do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf` , `xis_full.arf`
+- do the same as above to get: `xis_full_sr.pha` , `xis_full_bk.pha` , `xis1_full.rmf` , `xis_full.arf`    
+- something weird happened that the normalize count rate is higher in half obs than in the full one. Need to reproduce the full time obs.
 
 ## HXD
 
