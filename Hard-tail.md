@@ -10,3 +10,8 @@
 > The angle between the jet and the line of sight is greater than 70 degree.
 
 - [ ] **Observation phase?**
+
+- `170501_ABPX_nohardtail.xcm`  
+  **data**：ABPX  
+  **model** :gabs*const(powerlaw+gaussian+gaussian+powerlaw+pexrav)
+  **discussion** : 效果拔群
