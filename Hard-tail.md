@@ -13,5 +13,5 @@
 
 - `170501_ABPX_nohardtail.xcm`  
   **data**：ABPX  
-  **model** :gabs*const(powerlaw+gaussian+gaussian+powerlaw+pexrav)
+  **model** :gabs*const(powerlaw+gaussian+gaussian+powerlaw+pexrav)  
   **discussion** : 效果拔群
