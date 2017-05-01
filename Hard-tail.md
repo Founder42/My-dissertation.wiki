@@ -7,4 +7,6 @@
 
 > The hard excess could have a nonthermal origin, due to scattering of soft photons by electrons with a nonthermal distribution of velocities. These electrons could be part of a jet.
 
+> The angle between the jet and the line of sight is greater than 70 degree.
+
 - [ ] **Observation phase?**
