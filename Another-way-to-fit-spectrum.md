@@ -30,4 +30,4 @@
 - [ ] comptonTT 
 - [ ] Compton hump 
 # Physical model  
-  **const*TBABS*XSTAR_abs*gabs*(diskbb+gaussian+relxill/lp+powerlaw)
+  **const*TBABS*XSTAR_abs*gabs*(diskbb+gaussian+relxill/lp+powerlaw)**
